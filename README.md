@@ -1,1 +1,3 @@
-![CoolwindX's GitHub stats](https://github-readme-stats.vercel.app/api?username=coolwindx&theme=algolia&show_icons=true&count_private=true)
+![Stats](./profile/stats.svg)
+![Top Languages](./profile/top-langs.svg)
+![Pinned](./profile/pin-stats-organization-github-readme-stats.svg)
